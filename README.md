@@ -9,9 +9,10 @@
 
 ### 👋 About
 
-I'm SangJeek Lee. I build AI agents for [CLIC](https://www.useclic.com/) at **CryptoLab**. Previously at Genesis BBQ and Prediction.
-
-I make music, too. When I’m not making it, I like building places where people can listen together.
+- I'm SangJeek Lee, a backend engineer building AI agents for [CLIC](https://www.useclic.com/) at **CryptoLab**.
+- Previously at Genesis BBQ and Prediction.
+- Interested in distributed systems, LLMs and self-hosted infrastructure.
+- I make music and build places where people can listen together.
 
 ### 🛠️ Things I'm building
 

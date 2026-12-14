@@ -20,7 +20,7 @@ I make music, too. When I’m not making it, I like building places where people
 | 🎧 [PFPlay](https://pfplay.xyz/) | Take turns DJing in a shared listening room. |
 | 🪴 [Loft](https://loft.jeeklee.com/) | Meet in a pixel-art space, talk and listen to music together. |
 | 🔥 [Thermite](https://thermite.jeeklee.com/) | Review an AI research plan, then follow the evidence it gathers. |
-| 🔍 [EVIDEX](https://evidex.jeeklee.com/) | Explore connections across community posts and trace them back to the source. |
+| 🔍 [EVIDEX](https://evidex.jeeklee.com/) | Use AI-powered graphs to explore connections across community posts and trace them back to the source. |
 
 ### ✍️ Latest posts
 

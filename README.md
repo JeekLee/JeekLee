@@ -5,6 +5,7 @@
   <a href="https://jeeklee.github.io/"><img src="https://img.shields.io/badge/Blog-181717?style=flat&amp;logo=github&amp;logoColor=white" alt="Blog" height="20"></a>
   <a href="https://www.linkedin.com/in/sangjeek-lee-089186260/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHJlY3Qgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iMiIgZmlsbD0id2hpdGUiLz48cGF0aCBmaWxsPSIjMEE2NkMyIiBkPSJNMiA2aDIuNXY4SDJ6bTQgMGgyLjR2MS4xQzkgNi4yIDEwIDUuOCAxMSA1LjhjMi4yIDAgMyAxLjQgMyAzLjdWMTRoLTIuNVY5LjhjMC0xLjItLjQtMS44LTEuNC0xLjhTOC41IDguNyA4LjUgMTB2NEg2eiIvPjxjaXJjbGUgY3g9IjMuMjUiIGN5PSIzLjMiIHI9IjEuNDUiIGZpbGw9IiMwQTY2QzIiLz48L3N2Zz4%3D" alt="LinkedIn" height="20"></a>
   <a href="https://soundcloud.com/jay_mild"><img src="https://img.shields.io/badge/SoundCloud-FF3300?style=flat&amp;logo=soundcloud&amp;logoColor=white" alt="SoundCloud" height="20"></a>
+  <a href="mailto:j3kkun@gmail.com"><img src="https://img.shields.io/badge/j3kkun%40gmail.com-EA4335?style=flat&amp;logo=gmail&amp;logoColor=white" alt="j3kkun@gmail.com" height="20"></a>
 </p>
 
 ### 👋 About
